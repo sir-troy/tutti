@@ -4,6 +4,8 @@ Thirty complete scores in the library were converted from editions published by 
 Twenty-nine are dedicated to the public domain by their typesetters (CC0 1.0).
 Canon in D: typeset by Michael Fischer v. Mollard, Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Converted to another format; tempo and instrument names were set for this app.
 The music itself is in the public domain. The remaining six arrangements were written for this app.
+Twelve songs come from the OpenScore Lieder Corpus (https://github.com/OpenScore/Lieder) and five string quartet scores from OpenScore String Quartets (https://github.com/OpenScore/StringQuartets). Both are released under CC0 1.0. Some are single movements.
+Four choir hymns come from the Open Hymnal Project (http://openhymnal.org), released to the public domain.
 
 SYMBOL NAMES
 
